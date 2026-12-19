@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="فروشگاه اینترنتی سرویس VPN؛ خرید، تمدید و مدیریت سرویس در کنار ربات تلگرام.">
+  <title>Blu VPN MRKT</title>
+  <link rel="preload" href="assets/fonts/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Vazirmatn-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" type="image/webp" href="assets/img/logo.webp">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" data-nav="home" aria-label="خانه">
+      <img class="brand-mark" id="brandMark" src="assets/img/logo.webp" alt="Blu VPN MRKT">
+      <span class="brand-text"><strong id="brandName" dir="ltr">Blu VPN MRKT</strong><small id="brandSubtitle">مجموعه بزرگ خرید کانفیگ پرسرعت</small></span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="ناوبری اصلی">
+      <button class="nav-link is-active" data-nav="home">خانه</button>
+      <button class="nav-link" data-nav="buy">خرید</button>
+      <button class="nav-link" data-nav="services">سرویس‌ها</button>
+      <button class="nav-link" data-nav="support">پشتیبانی</button>
+    </nav>
+
+    <div class="top-actions">
+      <button class="wallet-pill" id="walletPill" type="button" aria-label="کیف پول">
+        <svg class="wallet-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 7.3V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-2.3c.6-.4 1-1 1-1.7V9c0-.7-.4-1.3-1-1.7zM5 5h14v2H5V5zm0 14V9h14v10H5zm12-5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg><span id="walletBalance">۰</span><small>تومان</small>
+      </button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <!-- HOME -->
+    <section class="view is-active" id="view-home" data-view="home">
+      <div class="announce" id="announce">
+        <button class="announce-close" id="announceClose" aria-label="بستن اعلان">×</button>
+        <strong>پیشنهاد ویژه فعاله</strong>
+        <span>قبل از گرون‌شدن دیتاسنترها، پلنت رو با قیمت امروز بگیر.</span>
+      </div>
+      <div class="home-hero">
+        <p class="home-kicker"><span class="dot"></span> <span id="serverCountText">۱۰ سرور پرقدرت آنلاین</span></p>
+        <h1>هنوز سرویسی نداری؟<br><span>همین حالا وصل شو.</span></h1>
+        <p class="home-sub">یه پلن انتخاب کن؛ بلافاصله بعد از پرداخت، کانفیگت آماده‌ست. امکان خرید از سایت و ربات تلگرام</p>
+        <p class="home-sub home-detail">با مجموعه‌ما اتصال پایدار و سریع داری، ضمانت سرورها که شک نکن میکنیم، دسترسی مطمئن به سرویس‌های بین‌المللی و مناسب برای Ai، تولید محتوا و استفاده حرفه‌ای گیمینگ، وب‌گردی، اپلود های سنگین که با ما اختلال معنا نداره!</p>
+        <div class="home-cta">
+          <button class="btn btn-buy-home" data-nav="buy">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V7a5 5 0 0 1 10 0v1h3L18.8 20.2a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 8h3zm2 0h6V7a3 3 0 0 0-6 0v1z"/></svg>
+            خرید سرویس
+          </button>
+          <button class="btn btn-gift-home" id="freeTestBtn" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7c-1.7 0-4-.8-4-2.6C8 2.7 9.4 2 10.6 2.6 12 3.3 12 7 12 7zm0 0c1.7 0 4-.8 4-2.6 0-1.7-1.4-2.4-2.6-1.8C12 3.3 12 7 12 7zM3 8h18v4H3V8zm2 5h6v9H5v-9zm8 0h6v9h-6v-9z"/></svg>
+            تست رایگان
+          </button>
+        </div>
+        <ul class="hero-points">
+          <li>تحویل آنی بعد از پرداخت</li>
+          <li>پشتیبانی 24/7</li>
+          <li>ضمانت کامل سرویس</li>
+        </ul>
+        <div class="home-facts">
+          <div class="fact-row"><span>لوکیشن منتخب</span><strong id="factLocations">۱۰</strong></div>
+          <div class="fact-row"><span>میانگین تحویل</span><strong>کمتر از ۵ ثانیه</strong></div>
+          <div class="fact-row"><span>پروتکل‌ها</span><strong dir="ltr">WireGuard · V2ray</strong></div>
+        </div>
+      </div>
+
+      <div class="seller-row">
+        <span class="seller-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V7a5 5 0 0 1 10 0v1h3L18.8 20.2a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 8h3zm2 0h6V7a3 3 0 0 0-6 0v1z"/></svg>
+        </span>
+        <div class="seller-copy">
+          <h3>خودت فروشنده شو</h3>
+          <p>پنل فروش با قیمت و برند خودت؛ بدون نیاز به سرور و زیرساخت.</p>
+        </div>
+        <button class="btn btn-ghost seller-btn" id="sellerBtn" type="button">دریافت پنل</button>
+      </div>
+
+      <div class="section-head home-servers-head">
+        <div><h2>سرورها</h2><p id="serverSubtitle">۱۰ سرور پرقدرت آنلاین</p></div>
+        <button class="text-link" data-nav="buy">همه محصول‌ها ←</button>
+      </div>
+      <div class="server-grid" id="serverGrid"></div>
+    </section>
+
+    <!-- BUY -->
+    <section class="view" id="view-buy" data-view="buy" hidden>
+      <div id="buyCategories">
+        <div class="buy-head">
+          <h1>خرید</h1>
+          <p>پلن رو انتخاب کن؛ همون لحظه بعد از پرداخت آماده‌ست.</p>
+        </div>
+
+        <div class="topic-chips" id="countryChips" hidden></div>
+
+        <div class="gift-row">
+          <span class="cat-icon cat-icon-grey" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 7c-1.7 0-4-.8-4-2.6C8 2.7 9.4 2 10.6 2.6 12 3.3 12 7 12 7zm0 0c1.7 0 4-.8 4-2.6 0-1.7-1.4-2.4-2.6-1.8C12 3.3 12 7 12 7zM3 8h18v4H3V8zm2 5h6v9H5v-9zm8 0h6v9h-6v-9z"/></svg>
+          </span>
+          <span class="cat-main"><strong>۰٫۱ گیگ هدیه</strong><small>برای ۱ روز، رایگان</small></span>
+          <button class="btn btn-ghost gift-btn" id="giftBtn" type="button">دریافت</button>
+        </div>
+
+        <div class="category-list" id="categoryList"></div>
+        <div class="empty card" id="catalogEmpty" hidden>
+          <h2 id="catalogEmptyTitle">پلنی موجود نیست</h2>
+          <p id="catalogEmptyText">به‌زودی پلن‌های جدید اضافه می‌شن.</p>
+        </div>
+      </div>
+
+      <div id="buyPlans" hidden>
+        <button class="back-link" id="backToCategories" type="button">→ دسته‌بندی‌ها</button>
+        <div class="buy-head">
+          <h1 id="categoryTitle">حجمی ویژه</h1>
+          <p id="categoryDesc"></p>
+        </div>
+        <div class="plan-list" id="planList"></div>
+        <div class="buy-summary card" id="buySummary">
+          <div><small>پلن انتخاب‌شده</small><strong id="summaryPlan">—</strong></div>
+          <div class="summary-price"><small>مبلغ قابل پرداخت</small><strong><span id="summaryPrice">۰</span> تومان</strong></div>
+          <button class="btn btn-primary btn-lg" id="checkoutBtn" type="button">ادامه و پرداخت</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="view" id="view-services" data-view="services" hidden>
+      <div class="buy-head"><h1>سرویس‌های من</h1><p>سرویس‌هایی که از سایت یا ربات خریده‌ای، اینجا کنار هم دیده می‌شن.</p></div>
+      <div class="ticket-list" id="serviceList" hidden></div>
+      <div class="empty card" id="servicesLogin" hidden>
+        <h2>برای دیدن سرویس‌ها وارد شو</h2>
+        <p>با همون حساب تلگرامی که تو ربات داری وارد شو؛ سرویس‌های ربات و سایت یکجا دیده می‌شن.</p>
+        <div class="hero-cta center"><button class="btn btn-primary" id="servicesLoginBtn" type="button">ورود به حساب</button></div>
+      </div>
+      <div class="empty card" id="servicesEmpty">
+        <div class="empty-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M4 4h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm3 3a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM4 14h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2zm3 3a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg>
+        </div>
+        <h2>هنوز سرویسی نداری</h2>
+        <p>یه پلن انتخاب کن؛ همون لحظه بعد از پرداخت آماده‌ست.</p>
+        <div class="hero-cta center">
+          <button class="btn btn-primary" data-nav="buy">خرید سرویس</button>
+          <button class="btn btn-ghost" id="freeTestBtn2" type="button">۰٫۱ گیگ هدیه</button>
+        </div>
+      </div>
+      <button class="btn btn-text btn-block" id="logoutBtn" type="button" hidden>خروج از حساب</button>
+    </section>
+
+    <!-- SUPPORT -->
+    <section class="view" id="view-support" data-view="support" hidden>
+      <div class="buy-head"><h1>پشتیبانی</h1><p>پیامت رو بفرست؛ جواب همین‌جا و توی همین صفحه میاد.</p></div>
+
+      <div class="segmented" role="tablist" aria-label="تیکت‌ها">
+        <button class="segment is-active" id="tabNewTicket" type="button" role="tab" aria-selected="true">تیکت جدید</button>
+        <button class="segment" id="tabMyTickets" type="button" role="tab" aria-selected="false">تیکت‌های من</button>
+      </div>
+
+      <form class="card support-form" id="supportForm">
+        <div class="form-group">
+          <span class="form-label">بخش</span>
+          <div class="topic-chips" id="topicChips">
+            <button class="topic-chip is-active" type="button" data-topic="سوال عمومی">سوال عمومی</button>
+            <button class="topic-chip" type="button" data-topic="مشکل اتصال">مشکل اتصال</button>
+            <button class="topic-chip" type="button" data-topic="خرید و پرداخت">خرید و پرداخت</button>
+            <button class="topic-chip" type="button" data-topic="پیشنهاد">پیشنهاد</button>
+          </div>
+        </div>
+
+        <label class="form-group"><span class="form-label">موضوع</span>
+          <input class="field" id="supportSubject" type="text" placeholder="مثلاً وصل نمی‌شم" required>
+        </label>
+
+        <label class="form-group"><span class="form-label">پیام</span>
+          <textarea id="supportMessage" rows="6" required
+            placeholder="مشکل رو کامل بنویس: کدوم سرویس، با کدوم برنامه و از کی. اگه پیام خطا دیدی همون رو بنویس."></textarea>
+        </label>
+
+        <p class="form-helper">هرچی دقیق‌تر بنویسی، سریع‌تر جواب می‌گیری. جواب همین‌جا و توی همین صفحه میاد.</p>
+        <button class="btn btn-primary btn-lg btn-block" type="submit">ثبت تیکت</button>
+      </form>
+
+      <div id="myTickets" hidden>
+        <div class="empty card" id="ticketsEmpty">
+          <h2>هنوز تیکتی نداری</h2>
+          <p>از بخش «تیکت جدید» اولین تیکتت رو ثبت کن.</p>
+        </div>
+        <div class="ticket-list" id="ticketList"></div>
+      </div>
+
+      <h2 class="contact-title">راه‌های ارتباط</h2>
+      <a class="contact-row card" id="telegramSupport" href="#" target="_blank" rel="noopener">
+        <span class="cat-icon cat-icon-blue" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M21.9 4.6 19 19.3c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.6L18.5 7c.4-.3-.1-.5-.6-.2L7.6 13.2 3.2 11.8c-1-.3-1-1 .2-1.4l17.3-6.7c.8-.3 1.5.2 1.2.9z"/></svg>
+        </span>
+        <span class="cat-main"><strong>پشتیبانی در تلگرام</strong><small id="telegramHandle">از طریق ربات تلگرام</small></span>
+        <span class="chevron" aria-hidden="true">‹</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="demo-badge" id="demoBadge">نسخه نمایشی فرانت‌اند</span>
+  </footer>
+
+  <!-- Mobile bottom nav -->
+  <nav class="bottom-nav" aria-label="ناوبری موبایل">
+    <button class="bottom-item is-active" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9.5 8.5h-2.8V21h-5.2v-6h-3v6H5.3v-9.5H2.5L12 3z"/></svg><span>خانه</span></button>
+    <button class="bottom-item" data-nav="buy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8V7a5 5 0 0 1 10 0v1h3L18.8 20.2a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 8h3zm2 0h6V7a3 3 0 0 0-6 0v1z"/></svg><span>خرید</span></button>
+    <button class="bottom-item" data-nav="services"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M4 4h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm3 3a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM4 14h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2zm3 3a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg><span>سرویس‌ها</span></button>
+    <button class="bottom-item" data-nav="support"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.9 2 11.7c0 2.7 1.5 5.1 3.8 6.6L5 22l4.2-2.1c.9.2 1.8.3 2.8.3 5.5 0 10-3.9 10-8.7S17.5 3 12 3z"/></svg><span>پشتیبانی</span></button>
+  </nav>
+
+  <!-- Checkout / payment sheet -->
+  <div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
+  <section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+    <button class="sheet-close" id="sheetClose" aria-label="بستن">×</button>
+
+    <div id="checkoutStep">
+      <h2 id="sheetTitle">تأیید خرید</h2>
+      <div class="checkout-price"><strong id="checkoutPrice">۰</strong><span>تومان</span></div>
+      <p class="checkout-plan" id="checkoutPlan">—</p>
+      <div class="kv"><span>موجودی کیف پول</span><strong><span id="checkoutWallet">۰</span> تومان</strong></div>
+      <div class="kv danger"><span>کسری</span><strong><span id="checkoutShortfall">۰</span> تومان</strong></div>
+
+      <button class="discount-toggle" id="discountToggle" type="button" aria-expanded="false">
+        <span>کد تخفیف داری؟</span><span aria-hidden="true">⌄</span>
+      </button>
+      <div class="discount-box" id="discountBox" hidden>
+        <input id="discountInput" type="text" placeholder="کد تخفیف رو اینجا بنویس" autocomplete="off">
+        <button class="btn btn-ghost" id="discountApply" type="button">اعمال</button>
+      </div>
+
+      <label class="form-group" id="usernameBox" hidden>
+        <span class="form-label">نام کاربری سرویس</span>
+        <input class="field" id="customUsername" type="text" dir="ltr" maxlength="40" autocomplete="off" placeholder="حروف انگلیسی، عدد، _ . -">
+      </label>
+
+      <button class="btn btn-primary btn-lg btn-block" id="payBtn" type="button">شارژ کیف پول و خرید</button>
+      <button class="btn btn-text btn-block" id="checkoutCancel" type="button">انصراف</button>
+    </div>
+
+    <div id="paymentStep" hidden>
+      <h2>شارژ کیف پول</h2>
+      <p class="sheet-sub" id="paymentSub"><strong id="paymentShortfall">۰ تومان</strong> کم داری؛ شارژ که بشه، خریدت خودکار انجام می‌شه.</p>
+
+      <div id="methodBox" hidden><div class="topic-chips" id="methodChips"></div></div>
+      <div id="topupBox" hidden>
+        <label class="form-group"><span class="form-label">مبلغ شارژ (تومان)</span>
+          <input class="field" id="topupAmount" type="text" inputmode="numeric" autocomplete="off" placeholder="مثلاً 100000">
+        </label>
+        <button class="btn btn-primary btn-lg btn-block" id="topupGo" type="button">ادامه</button>
+      </div>
+
+      <div class="pay-card" id="payCard">
+        <h3>واریز کن، بعد رسیدش رو بفرست</h3>
+        <p class="muted">تأیید معمولاً چند ثانیه طول می‌کشه.</p>
+
+        <div class="pay-row">
+          <div><small>مبلغ</small><strong><span id="payAmount">۰</span> تومان</strong><span class="muted" id="payAmountRial"></span></div>
+          <button class="copy-btn" data-copy-target="payAmountRaw" type="button" aria-label="کپی مبلغ">⧉</button>
+          <span id="payAmountRaw" hidden></span>
+        </div>
+
+        <div class="pay-row" id="cardRow">
+          <div><small>کارت</small><strong id="cardNumber" dir="ltr">شماره کارت فروشگاه</strong><span class="muted" id="cardHolder"></span></div>
+          <button class="copy-btn" data-copy-target="cardNumber" type="button" aria-label="کپی شماره کارت">⧉</button>
+        </div>
+
+        <div id="verifiedBox" hidden>
+          <h4>کارت پرداخت‌کننده</h4>
+          <div class="topic-chips" id="verifiedChips"></div>
+        </div>
+        <div id="cardVerifyBox" hidden>
+          <h4>تأیید کارت پرداخت‌کننده</h4>
+          <p class="muted">برای امنیت، ۴ رقم آخر کارتی که ازش واریز می‌کنی و عکس روی کارت (بدون CVV2 و تاریخ انقضا) رو بفرست.</p>
+          <input class="field" id="cardLast4" type="text" inputmode="numeric" maxlength="4" dir="ltr" placeholder="۴ رقم آخر کارت">
+          <label class="upload-box">
+            <input type="file" id="cardPhotoFile" accept="image/*" hidden>
+            <span id="cardPhotoLabel">+ عکس کارت رو اینجا بذار</span>
+          </label>
+        </div>
+
+        <h4>رسید پرداخت</h4>
+        <label class="upload-box">
+          <input type="file" id="receiptFile" accept="image/*" hidden>
+          <span id="receiptLabel">+ از اینجا عکس رسید اپلود کن</span>
+        </label>
+        <button class="btn btn-primary btn-lg btn-block" id="receiptSubmit" type="button">ارسال رسید برای فروشنده</button>
+      </div>
+      <button class="btn btn-text btn-block" id="paymentCancel" type="button">لغو درخواست</button>
+    </div>
+
+    <div id="loginStep" hidden>
+      <h2>ورود به حساب</h2>
+      <p class="sheet-sub">با همون حساب تلگرامی که تو ربات داری وارد شو؛ کیف پول و سرویس‌هات یکی‌ان.</p>
+
+      <div id="loginIdForm">
+        <label class="form-group"><span class="form-label">آیدی عددی یا یوزرنیم تلگرام</span>
+          <input class="field" id="loginId" type="text" dir="ltr" autocomplete="username" placeholder="@username یا 123456789">
+        </label>
+        <button class="btn btn-primary btn-lg btn-block" id="loginSend" type="button">ارسال کد در تلگرام</button>
+      </div>
+
+      <div id="loginCodeForm" hidden>
+        <p class="sheet-sub" id="loginCodeHint">کد ۶ رقمی توی تلگرام برات فرستاده شد.</p>
+        <label class="form-group"><span class="form-label">کد ورود</span>
+          <input class="field" id="loginCode" type="text" inputmode="numeric" maxlength="6" dir="ltr" autocomplete="one-time-code" placeholder="------">
+        </label>
+        <button class="btn btn-primary btn-lg btn-block" id="loginVerify" type="button">ورود</button>
+        <button class="btn btn-text btn-block" id="loginBack" type="button">تغییر آیدی</button>
+      </div>
+
+      <div class="muted" id="loginGate" hidden></div>
+      <div id="tgWidget"></div>
+      <p class="form-helper">ربات رو هنوز استارت نکردی؟ <a class="text-link" id="loginBotLink" href="#" target="_blank" rel="noopener">استارتش کن</a> و بعد برگرد.</p>
+    </div>
+
+    <div id="successStep" hidden>
+      <h2 id="successTitle">سرویست آماده‌ست</h2>
+      <p class="sheet-sub" id="successSub"></p>
+      <div id="successBody"></div>
+      <button class="btn btn-primary btn-lg btn-block" id="successGo" type="button">سرویس‌های من</button>
+    </div>
+
+    <div id="serviceStep" hidden>
+      <h2 id="serviceTitle">سرویس</h2>
+      <p class="sheet-sub" id="serviceSub"></p>
+      <div id="serviceBody"></div>
+    </div>
+
+    <div id="ticketStep" hidden>
+      <h2 id="ticketTitle">تیکت</h2>
+      <p class="sheet-sub" id="ticketSub"></p>
+      <div class="ticket-list" id="ticketThread"></div>
+      <form id="ticketReplyForm">
+        <label class="form-group"><span class="form-label">پاسخ</span>
+          <textarea id="ticketReplyText" rows="3" required placeholder="پیامت رو بنویس..."></textarea>
+        </label>
+        <button class="btn btn-primary btn-lg btn-block" type="submit">ارسال پاسخ</button>
+      </form>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/runtime-config.js"></script>
+  <script src="assets/js/api.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
